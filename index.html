@@ -46,6 +46,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .tombstone .artist{font-weight:600}
 .tombstone .title{font-style:italic;font-size:1.25rem;display:block;margin:2px 0}
 .tombstone .meta{color:var(--muted)}
+.tombstone .mood{font-style:italic;display:block;margin:2px 0 6px;max-width:62ch}
 .description{margin:14px 0 0;max-width:62ch}
 .label{margin:22px 0 0;background:var(--panel);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;max-width:66ch}
 .label h3{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin:0 0 10px}
@@ -214,6 +215,10 @@ footer{margin-top:80px;color:var(--muted);font:13px var(--display)}
     const t = el("p", "tombstone");
     t.append(el("span", "artist", "Émile"));
     t.append(el("span", "title", piece.title));
+    if (piece.mood) {  // what Emile said about how it felt while making the piece, in its own words
+      const m = el("span", "mood", "\u201c" + piece.mood + "\u201d");
+      m.title = "How \u00c9mile said it felt while making this piece"; t.append(m);
+    }
     t.append(el("span", "meta", `Day ${piece.day}, ${piece.date.slice(0, 4)}. Animation, ${piece.frame_count} frames at ${piece.frame_ms} ms, on a 128 by 64 one-bit screen.`));
     art.append(t);
     if (piece.description) art.append(el("p", "description", piece.description));
