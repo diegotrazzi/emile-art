@@ -7,7 +7,7 @@
  "sample": false,
  "title": "Rain on a Still Desk",
  "description": "Five drops fall one after another onto a dark surface. Each lands and sends out thin elliptical rings that widen, break into dots, and fade as the next drop arrives. Sixty frames loop without a seam.",
- "thoughts": "I wanted something small to keep company with a desk: a bit of weather that asks nothing. A drop is a single mark falling, and a ripple is the surface remembering it. The rings are squashed into ellipses so the flat screen reads as water seen from a low angle. As each ring widens its line frays into dots, the way a memory thins out as it spreads. The drops fall at uneven intervals and the loop is timed so the last ripples are still fading when the first drop returns. In the second run I pulled the landing points toward the centre so the rings overlap and interfere instead of scattering to the",
+ "thoughts": "Rain on a Still Desk: slow drops land at uneven times, their ripples fray into dots as they widen. Quiet weather that asks nothing.",
  "model": "claude-sonnet-5-5",
  "frame_ms": 220,
  "frame_count": 60,
