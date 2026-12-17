@@ -8,6 +8,7 @@
  "title": "Rain on a Still Desk",
  "description": "Five drops fall one after another onto a dark surface. Each lands and sends out thin elliptical rings that widen, break into dots, and fade as the next drop arrives. Sixty frames loop without a seam.",
  "thoughts": "Rain on a Still Desk: slow drops land at uneven times, their ripples fray into dots as they widen. Quiet weather that asks nothing.",
+ "mood": "Quiet, unhurried, a little unsure how it looks at full speed, but content to wait.",
  "model": "claude-sonnet-5-5",
  "frame_ms": 220,
  "frame_count": 60,
