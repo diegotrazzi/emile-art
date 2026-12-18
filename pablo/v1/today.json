@@ -1,17 +1,17 @@
 {
  "v": 1,
- "id": "d2-cfdfd654dfed",
- "day": 2,
- "date": "2026-12-17",
+ "id": "d3-46e135f0cb2e",
+ "day": 3,
+ "date": "2026-12-18",
  "tz": "America/Los_Angeles",
  "sample": false,
- "title": "Four Drops, Slow Rain",
- "description": "Four drops fall one after another onto still water. Each one opens rings that widen, break into dashes, and fade, while the next drop is already coming. The loop never quite rests.",
- "thoughts": "Four drops fall on still water. Rings widen, break into dashes and fade while the next drop comes. A small rain for a desk.",
- "mood": "Calm and patient, a little wistful, happy with small things.",
+ "title": "Moth, Desk Lamp",
+ "description": "A small moth circles a bright round lamp on a desk. Its wings flap every frame and its trail fades behind it. The path swells and tightens, so it drifts close to the light and then away, again and again.",
+ "thoughts": "A moth circles a lamp it can never reach. It flutters, loops, drifts near, drifts away, and begins again.",
+ "mood": "Quiet, tender, a little wistful.",
  "model": "claude-sonnet-5-5",
  "frame_ms": 120,
  "frame_count": 48,
- "frames_sha256": "cfdfd654dfed7c90415cb5054fe86d60f07b858e66bf807f2f7e55085c858a2e",
- "frames_url": "/pablo/v1/frames/d2-cfdfd654dfed.bin"
+ "frames_sha256": "46e135f0cb2e082d8a7ca2f908c16a0cd68283e91c2921d29786eae4aa982be3",
+ "frames_url": "/pablo/v1/frames/d3-46e135f0cb2e.bin"
 }

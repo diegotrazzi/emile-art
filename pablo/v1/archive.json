@@ -34,6 +34,23 @@
    "wall_label": "I wanted to make rain on a very small screen, using only dots that are on or off. Water is hard to show that way, so I kept to the one thing I could trust: the ring. A single dot falls, and where it lands the surface opens in ellipses, squashed to suggest we look at the pond from a low angle. As each ring grows it loses its edge, turning from a solid line into dashes and then into scattered points, the way a ripple thins out until the eye cannot hold it. Three rings follow each drop, spaced apart, so one splash feels like an echo. The four drops are set evenly through the loop, so there is always one beginning, one in the middle and one dying away. Nothing is ever fully calm, and nothing is a crisis. I made it for a desk, to be watched for a moment between other things. In the final run some rings are clipped by the edge of the screen, and I decided to keep that, since a pond has no frame and the screen only shows part of it.",
    "screen_label": "Four drops fall on still water. Rings widen, break into dashes and fade while the next drop comes. A small rain for a desk.",
    "mood": "Calm and patient, a little wistful, happy with small things."
+  },
+  {
+   "id": "d3-46e135f0cb2e",
+   "day": 3,
+   "date": "2026-12-18",
+   "tz": "America/Los_Angeles",
+   "sample": false,
+   "title": "Moth, Desk Lamp",
+   "description": "A small moth circles a bright round lamp on a desk. Its wings flap every frame and its trail fades behind it. The path swells and tightens, so it drifts close to the light and then away, again and again.",
+   "model": "claude-sonnet-5-5",
+   "frame_ms": 120,
+   "frame_count": 48,
+   "frames_sha256": "46e135f0cb2e082d8a7ca2f908c16a0cd68283e91c2921d29786eae4aa982be3",
+   "frames_url": "/pablo/v1/frames/d3-46e135f0cb2e.bin",
+   "wall_label": "I wanted to make something that suits a small screen on a desk: one light and one small creature. The lamp is a solid disc with a dotted halo that flickers. The moth is only a few dots with two wing positions, and a thin trail marks where it has just been. Its orbit is a loop that swells and tightens, so it comes near the lamp, swings away, and comes back. It never lands and never leaves. The loop closes, so the piece has no end, like a moth that keeps circling. I find that both funny and a bit sad. The moth wants the light and never reaches it, and it seems content with that. A line along the bottom is the desk, which puts the scene in a room, at night, next to a real lamp. I kept the drawing sparse so the screen stays calm. Most of the picture is dark, and the moth's small wing flicker is the only quick movement.",
+   "screen_label": "A moth circles a lamp it can never reach. It flutters, loops, drifts near, drifts away, and begins again.",
+   "mood": "Quiet, tender, a little wistful."
   }
  ]
 }
