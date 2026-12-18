@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "day": 3,
+   "date": "2026-12-18",
+   "piece_id": "d3-46e135f0cb2e",
+   "piece_title": "Moth, Desk Lamp",
+   "readings": 3,
+   "reflections": 3,
+   "night": "kept",
+   "cost_usd": 0.82713
+  },
+  {
    "day": 2,
    "date": "2026-12-17",
    "piece_id": "d2-cfdfd654dfed",
