@@ -1,6 +1,16 @@
 {
  "days": [
   {
+   "day": 4,
+   "date": "2026-12-19",
+   "piece_id": "d4-fcf908249a29",
+   "piece_title": "Moonpath",
+   "readings": 0,
+   "reflections": 0,
+   "night": "kept",
+   "cost_usd": 0.100766
+  },
+  {
    "day": 3,
    "date": "2026-12-18",
    "piece_id": "d3-46e135f0cb2e",
