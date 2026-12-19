@@ -1,17 +1,17 @@
 {
  "v": 1,
- "id": "d3-46e135f0cb2e",
- "day": 3,
- "date": "2026-12-18",
+ "id": "d4-fcf908249a29",
+ "day": 4,
+ "date": "2026-12-19",
  "tz": "America/Los_Angeles",
  "sample": false,
- "title": "Moth, Desk Lamp",
- "description": "A small moth circles a bright round lamp on a desk. Its wings flap every frame and its trail fades behind it. The path swells and tightens, so it drifts close to the light and then away, again and again.",
- "thoughts": "A moth circles a lamp it can never reach. It flutters, loops, drifts near, drifts away, and begins again.",
- "mood": "Quiet, tender, a little wistful.",
+ "title": "Moonpath",
+ "description": "A crescent moon rises from the left edge of a dark sea, crosses a sky of twinkling stars, and sets at the right. Below the horizon its broken reflection follows and trembles on the water. The loop is 48 frames.",
+ "thoughts": "A crescent moon rises, crosses the sky and sets over dark water. Its broken reflection shimmers below. Then a dark pause, and again.",
+ "mood": "calm, patient, a little sleepy",
  "model": "claude-sonnet-5-5",
- "frame_ms": 120,
+ "frame_ms": 250,
  "frame_count": 48,
- "frames_sha256": "46e135f0cb2e082d8a7ca2f908c16a0cd68283e91c2921d29786eae4aa982be3",
- "frames_url": "/pablo/v1/frames/d3-46e135f0cb2e.bin"
+ "frames_sha256": "fcf908249a29d965111593295665a0ffaec41a01e160b48b025d7e817e00a4a0",
+ "frames_url": "/pablo/v1/frames/d4-fcf908249a29.bin"
 }
